@@ -1,0 +1,20 @@
+{
+  "notify_title": "Lifeinvader",
+  "press_start": "Press E to start robbery",
+  "already_waiting": "You are already robbing Lifeinvader.",
+  "robbery_started": "Robbery started. Wait %s seconds.",
+  "robbery_timer": "Robbery time left: %s seconds",
+  "robbery_complete": "Robbery complete. You received $%s.",
+  "robbery_cancelled": "The robbery was cancelled.",
+  "cancelled_too_far": "The robbery was cancelled because you left the area.",
+  "cancelled_dead": "The robbery was cancelled because you died.",
+  "already_active": "Someone is already robbing Lifeinvader.",
+  "cooldown_active": "Lifeinvader was robbed recently. Try again in %s seconds.",
+  "too_far_start": "You are too far away to start the robbery.",
+  "too_far_finish": "You moved too far away, so the robbery failed.",
+  "inventory_full": "You cannot carry the reward.",
+  "reward_failed": "Reward failed.",
+  "reward_error": "Reward failed: %s",
+  "no_qbcore": "QBCore was not found.",
+  "player_missing": "Player data was not found."
+}

@@ -1,0 +1,20 @@
+{
+  "notify_title": "Lifeinvader",
+  "press_start": "Paina E aloittaaksesi ryöstön",
+  "already_waiting": "Ryöstät jo Lifeinvaderia.",
+  "robbery_started": "Ryöstö aloitettu. Odota %s sekuntia.",
+  "robbery_timer": "Ryöstöä jäljellä: %s sekuntia",
+  "robbery_complete": "Ryöstö valmis. Sait $%s.",
+  "robbery_cancelled": "Ryöstö peruttiin.",
+  "cancelled_too_far": "Ryöstö peruttiin, koska poistuit alueelta.",
+  "cancelled_dead": "Ryöstö peruttiin, koska kuolit.",
+  "already_active": "Joku ryöstää jo Lifeinvaderia.",
+  "cooldown_active": "Lifeinvader ryöstettiin juuri. Yritä uudelleen %s sekunnin päästä.",
+  "too_far_start": "Olet liian kaukana aloittaaksesi ryöstön.",
+  "too_far_finish": "Liikuit liian kauas, joten ryöstö epäonnistui.",
+  "inventory_full": "Et voi kantaa palkkiota.",
+  "reward_failed": "Palkkion antaminen epäonnistui.",
+  "reward_error": "Palkkion antaminen epäonnistui: %s",
+  "no_qbcore": "QBCorea ei löytynyt.",
+  "player_missing": "Pelaajan tietoja ei löytynyt."
+}
